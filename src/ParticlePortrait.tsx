@@ -73,6 +73,6 @@ export default function ParticlePortrait() {
   return <div className="portrait-stage portrait-pixel-stage" aria-label="Animated particle portrait of Sai Charan Katta">
     {data && !failed ? <Canvas camera={{ position: [0, 0, 9], fov: 35 }} dpr={[1, 1.5]} gl={{ alpha: true, antialias: false }}>
       <Cloud data={data} />
-    </Canvas> : <img src="/Portfolio/images/profile.jpg" alt="Sai Charan Katta portrait" className="portrait-fallback-image" />}
+    </Canvas> : <img src={portraitData} alt="Sai Charan Katta portrait" className="portrait-fallback-image" onError={(e) => { e.currentTarget.style.display = "none"; }} />}
   </div>;
 }
