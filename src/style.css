@@ -10,3 +10,7 @@
 .hero .portrait-stage{z-index:3;right:3%;top:13%;width:min(40vw,500px);height:min(52vw,600px);opacity:1;filter:drop-shadow(0 18px 36px #0009)}
 .hero .portrait-particles{opacity:1;display:block}
 @media(max-width:800px){.hero{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;padding-top:96px;min-height:100svh;overflow:hidden}.hero .portrait-stage{position:relative;top:auto;right:auto;align-self:center;width:min(76vw,350px);height:min(88vw,405px);flex:none;opacity:1;margin:0 auto 8px}.hero .hero-copy{z-index:2;width:100%;max-width:100%}.hero h1{font-size:clamp(52px,13vw,86px);margin:14px 0}.hero .intro{font-size:15px;line-height:1.55}.hero .scroll{display:none}}
+
+/* Image fallback and Three.js portrait canvas; no layout changes. */
+.portrait-pixel-stage>canvas,.portrait-pixel-stage>div{width:100%!important;height:100%!important;display:block}
+.portrait-fallback-image{width:100%;height:100%;object-fit:cover;object-position:center;mask-image:radial-gradient(ellipse at center,#000 48%,transparent 78%)}
