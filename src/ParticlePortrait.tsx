@@ -5,7 +5,7 @@ export default function ParticlePortrait(){
  const canvas=useRef<HTMLCanvasElement>(null);
  useEffect(()=>{
   const el=canvas.current;if(!el)return;const ctx=el.getContext('2d');if(!ctx)return;
-  const img=new Image();img.src=import.meta.env.BASE_URL+'images/profile.jpg';
+  const img=new Image();img.src='/Portfolio/images/profile.jpg';
   let dots:Dot[]=[];let raf=0;let visible=true;let pointer={x:-1000,y:-1000};
   const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const onMove=(e:PointerEvent)=>{const b=el.getBoundingClientRect();pointer={x:(e.clientX-b.left)*el.width/b.width,y:(e.clientY-b.top)*el.height/b.height}};
